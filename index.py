@@ -89,16 +89,57 @@
 #         print (count)
 # this is the false code bcz you does not have to print(count) in the loop you have to print it outside the loop)
 
-n = int(input("enter the number:"))
+# n = int(input("enter the number:"))
 
-count = 0
+# count = 0
 
-for i in range(1, n+1):
-    if n % i == 0:
-        count = count + 1
+# for i in range(1, n+1):
+#     if n % i == 0:
+#         count = count + 1
 
-if count == 2:
-    print("the number is prime")
-else:
-    print("the number is not prime")
+# if count == 2:
+#     print("the number is prime")
+# else:
+#     print("the number is not prime")
 
+
+# a = "MUHAMMADEZAAN"
+
+# print(a[::-1])
+
+# reverse looping in string
+
+# a = "MUHAMMADEZAAN"
+# for i in range(len(a)-1,-1,-1):
+#     print(a[i])
+
+
+
+#  a = "MUHAMMADEZAAN"
+# b = ""
+#  for i in range(len(a)-1,-1,-1):
+#      print(a[i])
+
+
+
+
+# a = input("enter your string:")
+
+# char = 0
+# dig = 0
+# spec = 0
+
+#isalpha() is used to check whether the character is an alphabet or not.
+#isdigit() is used to check whether the character is a digit or not.
+
+# for i in a:
+#     if i.isalpha():
+#         char += 1
+#     elif i.isdigit():
+#         dig += 1
+#     else:
+#         spec += 1
+
+# print("Number of characters:", char)
+# print("Number of digits:", dig)
+# print("Number of special characters:", spec)
