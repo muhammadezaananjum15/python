@@ -67,7 +67,7 @@
 #     if n%i == 0:
 #         print(i)
 
-
+# range(start, stop, step)
             
 # n = int (input ("which number factors you want to know: "))
 # sum = 0
@@ -143,3 +143,64 @@
 # print("Number of characters:", char)
 # print("Number of digits:", dig)
 # print("Number of special characters:", spec)
+
+
+
+#while loop
+# breaking each digit of a number using while loop
+
+
+# a = 9084
+
+# while a > 0:
+    
+#     print (a % 10)
+#     a = a // 10
+
+# a = int(input("enter the number:"))
+# rev = 0 
+# while a > 0:
+#     rev = rev * 10 + (a % 10)
+#     a = a // 10
+#     print ("the reverse of the number is:", rev)
+# a = int(input("enter the number:"))
+# rev = 0 
+# copy = a  # Store the original number for final output
+# while a > 0:
+#     rev = rev * 10 + (a % 10)
+#     a = a // 10
+# if rev == copy:
+#     print("the number is a palindrome")
+# else:
+#     print("the number is not a palindrome")
+
+
+# import random 
+
+# # num = random().randint(1,100)
+# num = random.randint(1, 100)
+
+# tries = 0
+
+# # guess = input("guess what is the number between 1 to 100 ")
+
+
+# while True:
+#     guess = int(input("Guess the number between 1 and 100: "))
+    
+
+#     if num == guess:
+#         tries += 1
+#         print("Right, man!",{tries})
+#         break
+#     elif num < guess:
+#         tries += 1
+#         print("Go a little lower",{tries})
+#     elif num > guess:
+#                 tries += 1
+#                 print("Go a little higher",{tries})
+#     else:
+#         tries += 1
+#         print("wrong",{tries})
+
+    
